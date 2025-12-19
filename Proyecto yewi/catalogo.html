@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yewi - Catálogo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h2>Yewi</h2>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="quienes-somos.html">Quiénes Somos</a>
+    </nav>
+  </header>
+
+  <section class="catalogo">
+    <h1>Nuestro Catálogo</h1>
+    <p>Estos son algunos de nuestros peluches más populares.</p>
+
+    <div class="productos">
+      <div class="producto">
+        <img src="images/oso.png" alt="Peluche 1">
+        <h3>Osito</h3>
+        <p>Suave y adorable, ideal para regalos.</p>
+        <span class="precio">$250 MXN</span>
+      </div>
+
+      <div class="producto">
+        <img src="images/conejo.png" alt="Peluche 2">
+        <h3>Conejito</h3>
+        <p>Perfecto para acompañar noches tranquilas.</p>
+        <span class="precio">$220 MXN</span>
+      </div>
+
+      <div class="producto">
+        <img src="images/dinosaurio.png" alt="Peluche 3">
+        <h3>Dinosaurio</h3>
+        <p>¡Para los pequeños aventureros!</p>
+        <span class="precio">$300 MXN</span>
+      </div>
+
+      <div class="producto">
+        <img src="images/cabra.png" alt="Peluche 4">
+        <h3>Cabra</h3>
+        <p>Para los pequeños que quieran algo único y diferente.</p>
+        <span class="precio">$350 MXN</span>
+      </div>
+
+      <div class="producto">
+        <img src="images/perro.png" alt="Peluche 5">
+        <h3>Perro</h3>
+        <p>Un compañero fiel, listo para jugar.</p>
+        <span class="precio">$200 MXN</span>
+      </div>
+
+      <div class="producto">
+        <img src="images/gato.png" alt="Peluche 6">
+        <h3>Gato</h3>
+        <p>Serio y elegante, pero juguetón.</p>
+        <span class="precio">$200 MXN</span>
+      </div>
+
+      <div class="producto">
+        <img src="images/pulpo.png" alt="Peluche 7">
+        <h3>Pulpo</h3>
+        <p>Ocho brazos para abrazarte</p>
+        <span class="precio">$300 MXN</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p onclick="toggleContacto()" class="contacto-toggle">Contáctanos</p>
+
+    <div id="contacto" class="contacto-form oculto">
+      <h3>Envíanos un mensaje</h3>
+      <form onsubmit="enviarFormulario(event)">
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="email" placeholder="Tu correo" required>
+        <textarea rows="4" placeholder="Mensaje" required></textarea>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </div>
+
+    <p class="copy">© 2025 Yewi - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script_js_peluches.js"></script>
+</body>
+</html>

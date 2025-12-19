@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yewi - Inicio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h2>Yewi</h2>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="quienes-somos.html">Quiénes Somos</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <h1>Bienvenido a Yewi</h1>
+    <p>Los peluches más adorables, suaves y llenos de magia.</p>
+    <a class="btn" href="catalogo.html">Ver Catálogo</a>
+  </section>
+
+  <footer>
+    <p onclick="toggleContacto()" class="contacto-toggle">Contáctanos</p>
+
+    <div id="contacto" class="contacto-form oculto">
+      <h3>Envíanos un mensaje</h3>
+      <form onsubmit="enviarFormulario(event)">
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="email" placeholder="Tu correo" required>
+        <textarea rows="4" placeholder="Mensaje" required></textarea>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </div>
+
+    <p class="copy">© 2025 Yewi - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script_js_peluches.js"></script>
+</body>
+</html>
