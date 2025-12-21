@@ -74,7 +74,24 @@ section {
 }
 
 .catalogo, .quienes-somos {
-  background: #fff;
+  background-image: url("images/textura-de-juguete-esponjoso-de-cerca.jpg");
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-size: cover;
+  background-position: center;
+  max-height: 100vh;
+}
+
+.quienes-somos h1 {
+  font-size: 4rem;
+  color: orange;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.quienes-somos p {
+  font-size: 1.5rem;
+  color: yellow;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
 
 /* ============================ */
