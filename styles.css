@@ -60,6 +60,19 @@ section {
   max-height: 100vh;
 }
 
+
+.hero h1 {
+  font-size: 4rem;
+  color: orange;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero p {
+  font-size: 1.5rem;
+  color: yellow;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
 .catalogo, .quienes-somos {
   background: #fff;
 }
