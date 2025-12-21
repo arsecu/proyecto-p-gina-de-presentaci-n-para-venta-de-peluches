@@ -54,9 +54,10 @@ section {
 .hero {
   background-image: url("images/textura-de-juguete-esponjoso-de-cerca.jpg");
   background-repeat: no-repeat;
-  background-attachment: fixed;
+  background-attachment: scroll;
   background-size: cover;
   background-position: center;
+  max-height: 100vh;
 }
 
 .catalogo, .quienes-somos {
